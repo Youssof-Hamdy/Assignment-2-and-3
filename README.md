@@ -19,3 +19,19 @@ ros2 run arm_control_bridge serial_bridge
 
 3. GRAPHICAL OVERVIEW
 ros2 run rqt_graph rqt_graph
+
+4. DEPENDENCIES
+- ROS 2 Jazzy (colcon, ros2_control, Gazebo / ros_gz_sim, rqt_graph)
+- Workspace packages: arm_description, arm_control_bridge, arm_interfaces
+- Python serial library (pyserial) and Arduino firmware
+
+5. TRANSPORT & MESSAGE FORMAT
+- Transport: USB Serial over /dev/ttyACM0 at 115200 baud (serial_bridge)
+- Message format: Comma-separated joint & gripper angle values (verify units/delimiter in firmware)
+
+6. PIN MAPPING
+- Joint 1: [PWM Pin]
+- Joint 2: [PWM Pin]
+- Joint 3: [PWM Pin]
+- Joint 4: [PWM Pin]
+- Gripper: [PWM Pin]
