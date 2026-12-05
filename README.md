@@ -1,4 +1,4 @@
-Youssof Hamdy Sayed Ahmed 9473 Moaz Yasser 9746 Ahmed Khaled 9275
+Youssof Hamdy Sayed Ahmed 9473 Ahmed Khaled 9275
 
 1. SYSTEM INITIALIZATION & BUILD
 cd ~/arm_ws
